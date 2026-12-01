@@ -28,8 +28,8 @@ export async function getRemoteStyles(remotes: Remote[], publicBase: string): Pr
         const manifest = (await response.json()) as Manifest;
         return (manifest.exposes ?? []).flatMap((expose) =>
           [...(expose.assets?.css?.sync ?? []), ...(expose.assets?.css?.async ?? [])].map(
-            // Absolute, and resolved exactly like the remote entry does in the
-            // browser, so the entry finds this <link> and does not add a second one.
+            // Same URL the remote's chunks resolve in the browser, so this <link>
+            // is reused there and no second one is added.
             (file) => new URL(file, publicEntry).href
           )
         );

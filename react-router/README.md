@@ -41,10 +41,14 @@ All URL logic (base URL, CDN, where the remote is mounted) lives in the host, in
 The remote needs no `?url` import, no `<link>` in its components and no
 `experimental.renderBuiltUrl`.
 
-In the browser the remote entry resolves the same files with
-`new URL(file, import.meta.url)` and skips any stylesheet whose `<link>` already exists, so the
-host's link is reused and nothing is loaded twice. The hrefs must be absolute for that match; a
-relative one still works but adds a second `<link>` for the same URL.
+In the browser the remote's chunks load their CSS through Vite's preload helper, which skips any
+stylesheet whose `<link>` already resolves to the same URL, so the host's link is reused and
+nothing is loaded twice.
+
+If the remote is registered through `mf-manifest.json` instead of `remoteEntry.js`, the Module
+Federation runtime preloads the CSS itself and compares the raw `href` attribute with the full
+URL. Keep the hrefs absolute in that case; a pathname-only one still works but adds a second
+`<link>` for the same URL.
 
 If the manifest cannot be fetched the page still renders, and the CSS arrives when the remote's
 JS loads.
