@@ -1,6 +1,6 @@
 {
   "name": "angular",
-  "description": "Module Federation Vite + Angular is now possible",
+  "description": "Module Federation Vite + plain Angular (vite-plugin-ngp)",
   "scripts": {
     "dev": "pnpm --filter angular-* dev",
     "build": "pnpm --filter angular-* build",

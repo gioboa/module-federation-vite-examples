@@ -1,4 +1,4 @@
-# Angular host and remote
+# Angular (vite-plugin-ngp) host and remote
 
 ## Getting started
 

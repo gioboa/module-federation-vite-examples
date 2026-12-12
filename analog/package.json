@@ -1,0 +1,9 @@
+{
+  "name": "analog",
+  "description": "Module Federation Vite + Angular (Analog) is now possible",
+  "scripts": {
+    "dev": "pnpm --filter analog-* dev",
+    "build": "pnpm --filter analog-* build",
+    "preview": "pnpm --filter analog-* preview"
+  }
+}
