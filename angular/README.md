@@ -2,6 +2,8 @@
 
 ## Getting started
 
+Requires Node 26, Angular 22.3 and Vite 8.3+ ([vite-plugin-ngp](https://github.com/push-based/vite-plugin-ngp)).
+
 From this directory execute:
 
 - pnpm preview

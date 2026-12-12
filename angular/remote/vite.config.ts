@@ -1,7 +1,7 @@
 import { federation } from "@module-federation/vite";
 import { ngp } from "@push-based/vite-plugin-ngp";
 import { defineConfig } from "vite";
-import packageJson from "./package.json";
+import packageJson from "./package.json" with { type: "json" };
 
 const { dependencies } = packageJson;
 const shared = Object.fromEntries(

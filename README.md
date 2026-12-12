@@ -9,8 +9,8 @@ A collection of Module Federation examples built with Vite, used to test new [@m
 | Example                        | Host            | Remote            | Framework                       |
 | ------------------------------ | --------------- | ----------------- | ------------------------------- |
 | [Alpine](./alpine)             | `alpine-host`   | `alpine-remote`   | Alpine.js                       |
-| [Analog](./analog)             | `analog-host`   | `analog-remote`   | Angular 21 + Analog             |
-| [Angular](./angular)           | `angular-host`  | `angular-remote`  | Angular 22 + vite-plugin-ngp    |
+| [Analog](./analog)             | `analog-host`   | `analog-remote`   | Angular + Analog                |
+| [Angular](./angular)           | `angular-host`  | `angular-remote`  | Angular + vite-plugin-ngp       |
 | [Astro](./astro)               | `astro-host`    | `astro-remote`    | Astro 7                         |
 | [Ember](./ember)               | `ember-host`    | `ember-remote`    | Ember 7                         |
 | [Lit](./lit)                   | `lit-host`      | `lit-remote`      | Lit                             |
@@ -32,6 +32,8 @@ Each example follows a **host/remote** architecture with shared dependencies.
 - Vite 8
 
 ## Getting Started
+
+Requires Node 26.
 
 ```bash
 # Install dependencies
