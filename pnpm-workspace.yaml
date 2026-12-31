@@ -12,4 +12,4 @@ allowBuilds:
   vue-demi: true
 
 catalog:
-  "@module-federation/vite": "https://pkg.pr.new/@module-federation/vite@1744"
+  "@module-federation/vite": "https://pkg.pr.new/@module-federation/vite@3add4c0"
